@@ -27,3 +27,21 @@ name = "my name is janapareddy prabha"
 for i in name:
     if i in "aeiou":
         print(i)
+
+
+
+
+#write a program to list all the even nmbers in one list and all odd numbers in list .
+input_list = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+even_numbers_list = []
+odd_numbers_list = []
+
+for i in input_list:
+    if i % 2 == 0:
+        even_numbers_list.append(i)
+    else:
+        odd_numbers_list.append(i)
+
+print(even_numbers_list)
+print(odd_numbers_list)

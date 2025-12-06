@@ -6,27 +6,32 @@ Prabha-25-17000-chennai
 Nirmala-28-25000-banglore
 Hari-35-10000-hyderabad'''
 
-'''
-algotham
---------
-*input-> multi line string which contains employee info.
-*input-> employee name (prabha).
-*loop over the lines of the input string.
-*use splitlines()or split('\n')method to split with lines.
-*check if the line contains the required employee name.
-* if yes,split the line with hypen(-).
-* store the relevent information based on indexing and disply it.'''
 
-name = "prabha"
+lines = employe_data.split("\n")
+headers = lines[0].split("-")
+result = []
 
-for line in employe_data.splitlines():
-    if name in line:
-        info = line.split('-')
-        print({'name':info[0],'age':info[1],'salary':info[2],'location':info[3]})
+for line in lines[1:]:
+    value = line.split("-")
+    emp_dict = dict(zip(headers, value))
+    result.append(emp_dict)
+
+for emp in result:
+    print(emp)
 
 
+from unittest import result
+
+####################################################
+
+#example for decorator
 
 
+def add(values):
+    for i in values:
+        if i % 2 == 0:
+            yield i
 
-data = input(name)
-print(name)
+numbers = add([100])
+for ele in numbers:
+    print(ele)
